@@ -153,11 +153,8 @@ PACKAGES=(
 )
 
 REMOVE_PACKAGES=(
-  fcitx5
-  gnome-calculator-gtk3
-  hydrapaper-no-pandoc-git
-  libsoup
-  libxml2-legacy
+  dotnet-runtime-9.0
+  js128
 )
 
 REPOS=(
